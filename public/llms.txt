@@ -1,0 +1,53 @@
+# Select VFX Studio
+
+> Select VFX Studio is a visual effects and post-production studio based in Chennai, India, with a presence in Los Angeles. Started in June 2022 by Charles Jeyakumar (Founder and CEO), it delivers paint and prep, rotoscoping, matchmove, rotomation, 2D and 3D compositing, digital matte painting, beauty fixes and de-ageing for films, series, commercials and games. TPN (Trusted Partner Network) Gold Shield status. Contact: business@selectvfx.studio
+
+## Key pages
+- [Home](https://selectvfx.studio/): Studio overview and showreel.
+- [Services](https://selectvfx.studio/services): The seven VFX disciplines Select delivers, with the paint and prep workflow and FAQ.
+- [Case studies](https://selectvfx.studio/case-studies): Delivery breakdowns with shot counts and schedules.
+- [Dune: Part Two case study](https://selectvfx.studio/case-studies/dune-part-two): 372 roto, paint and prep shots in 51 packages over three months for an Oscar-winning film.
+- [Alien: Romulus case study](https://selectvfx.studio/case-studies/alien-romulus): 66 shots of wire removal, tracker-marker clean-up and character roto.
+- [The Lost Bus case study](https://selectvfx.studio/case-studies/the-lost-bus): 81 roto, paint and tracking shots over 4.5 months for Apple Original Films.
+- [Press](https://selectvfx.studio/press): Select VFX Studio in the news, including the February 2026 PR Newswire release on its position as a trusted global VFX partner.
+- [Work](https://selectvfx.studio/work): Film, series and commercial credits.
+- [Studio and founder](https://selectvfx.studio/studio): Founder note from Charles Jeyakumar, studio locations, security and partnerships.
+- [Blogs](https://selectvfx.studio/blogs): Articles on VFX, rotoscoping, matchmove, compositing, outsourcing and AI.
+- [Contact](https://selectvfx.studio/contact): Start a project, request an NDA or apply for a role.
+
+## Quick facts
+- Founded: June 2022. Founder and CEO: Charles Jeyakumar (https://www.imdb.com/name/nm16017239/).
+- Locations: Chennai, India and Los Angeles, USA.
+- Services: Paint, prep and clean-up, Rotoscoping, Matchmove, Rotomation and rotoanim, 2D and 3D compositing, Digital matte painting, Beauty fixes and de-ageing.
+- Security: Trusted Partner Network (TPN) Gold Shield. NDAs signed before any material is shared.
+- Emails: business@selectvfx.studio (general), producers@selectvfx.studio (production partnerships), careers@selectvfx.studio (careers).
+
+## Frequently asked questions
+- What is Select VFX Studio? Select VFX Studio is a visual effects and post-production studio based in Chennai, India, with a presence in Los Angeles. It was started in June 2022 by Charles Jeyakumar and works on films, series, commercials and games.
+- What VFX services does Select VFX Studio offer? Select offers paint, prep and clean-up, rotoscoping, matchmove, rotomation and rotoanim, 2D and 3D compositing, digital matte painting, beauty fixes and de-ageing. Each shot is planned by a supervisor and delivered by one team.
+- What is paint and prep in VFX? Paint and prep is the work of removing things the audience was never meant to see, such as wires, rigs, cables, tracking markers, crew, reflections and dust, and rebuilding the image underneath. Every plate that reaches compositing, CG or matte painting is built on this work.
+- Is Select VFX Studio secure enough for studio projects? Yes. Select holds Trusted Partner Network (TPN) Gold Shield status and is happy to sign a non-disclosure agreement before any material is shared.
+- Does Select VFX Studio use AI in its workflows? Select combines traditional frame-by-frame paint with tracking, roto, projections, procedural techniques and AI-assisted tools where they give the production a real advantage. Artists and supervisors still make the creative calls.
+- Which productions has Select VFX Studio worked on? The Work page lists credits across films, series and commercials, including Dune: Part Two, Alien: Romulus, The Marvels, Fast X, Madame Web, Damsel and Squid Game.
+- How do I start a project with Select VFX Studio? Email business@selectvfx.studio or use the form on the Contact page with your production, stage, delivery date and approximate shot count. A finished brief helps, but an unfinished problem is fine too.
+
+## Blog articles (written by Charles Jeyakumar)
+- [Inside the Roto Department: What Rotoscoping Really Takes on a Film or Series](https://selectvfx.studio/blog/roto-department-rotoscoping-vfx): A VFX director with 20 years of experience explains how a roto department works, what drives cost and quality, and how AI is changing rotoscoping.
+- [How CGI Is Really Made: A VFX Director’s Walkthrough of the Pipeline](https://selectvfx.studio/blog/cgi-pipeline-film-series): From modelling to final render, a VFX director with 20 years of experience explains the CGI pipeline, what makes CG look real, and where the time goes.
+- [What Actually Happens in Post-Production: A VFX Director’s Guide from Wrap to Delivery](https://selectvfx.studio/blog/film-post-production-workflow): A VFX director with 20 years of experience walks through every stage of post-production, from edit to colour, sound, VFX and final delivery.
+- [Hybrid AI Production in VFX: How Real Actors, Generative AI and Compositing Work Together](https://selectvfx.studio/blog/hybrid-ai-production-in-vfx): A VFX director with 20 years in the industry explains hybrid AI production: what to shoot for real, what AI can generate, and how compositing makes it hold up.
+- [3DEqualizer Explained: The Sci-Tech Oscar-Winning Camera Tracking Software Behind Modern VFX](https://selectvfx.studio/blog/3dequalizer-sci-tech-oscar-tracking-software): What is 3DEqualizer and why did it win a Sci-Tech Oscar? A VFX director with 20 years' experience explains camera tracking, matchmoving and how 3DE is used.
+- [What Is Deep Compositing? A VFX Director's Guide to Deep Data in Nuke](https://selectvfx.studio/blog/what-is-deep-compositing): Deep compositing explained by a VFX director with 20 years' experience: how deep data works, how it differs from flat compositing, and when to use it in Nuke.
+- [What Is Gaussian Splatting? A VFX Director’s Guide to 3D Capture for Film and TV](https://selectvfx.studio/blog/what-is-gaussian-splatting): Gaussian splatting explained by VFX leaders with 20 years’ experience: how it works, how it compares with photogrammetry and NeRF, and how studios use it in 2026.
+- [What Is Rotoscoping in VFX? A Producer's Guide](https://selectvfx.studio/blog/what-is-rotoscoping-in-vfx): A producer's guide to rotoscoping in VFX: what it is, how the process works, and what to look for in a professional rotoscoping partner.
+- [Matchmove vs Rotomation: Which Service Does Your Project Need?](https://selectvfx.studio/blog/matchmove-vs-rotomation): Confused between matchmove and rotomation? Learn what each VFX tracking service does and which one your project actually needs.
+- [How to Choose the Right VFX Outsourcing Partner](https://selectvfx.studio/blog/how-to-choose-vfx-outsourcing-partner): A producer's checklist for vetting a VFX outsourcing partner: certifications, portfolio, pipeline fit, and the red flags to watch for before you sign.
+- [The Complete VFX Outsourcing Workflow: From Footage Delivery to Final Shots](https://selectvfx.studio/blog/vfx-outsourcing-workflow): A step-by-step guide to the VFX outsourcing workflow, from secure footage delivery through roto, compositing, review, and final shot delivery.
+- [When Should You Outsource Rotoscoping?](https://selectvfx.studio/blog/when-to-outsource-rotoscoping): A producer's guide to when outsourcing rotoscoping makes sense, what offshore rotoscoping services offer, and how to vet the right vendor.
+
+## Key pages
+- [Home](https://selectvfx.studio/)
+- [Work](https://selectvfx.studio/work)
+- [Services](https://selectvfx.studio/services)
+- [Studio](https://selectvfx.studio/studio)
+- [Contact](https://selectvfx.studio/contact)
