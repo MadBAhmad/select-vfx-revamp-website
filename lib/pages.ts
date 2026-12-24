@@ -27,7 +27,9 @@ const unescapeHtml = (s: string) =>
     .replace(/&amp;/g, "&");
 
 export function parseFile(file: string): ParsedPage {
-  const html = fs.readFileSync(path.join(ROOT, file), "utf8");
+  const html = fs
+    .readFileSync(path.join(ROOT, file), "utf8")
+    .replace(/(["'])img\//g, "$1/img/");
   const headEnd = html.indexOf("</head>");
   const head = html.slice(0, headEnd);
   let body = html.slice(html.indexOf(">", html.indexOf("<body")) + 1, html.lastIndexOf("</body>"));
