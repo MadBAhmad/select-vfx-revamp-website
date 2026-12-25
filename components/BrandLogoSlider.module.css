@@ -1,84 +1,64 @@
 .section {
-  overflow: hidden;
-  padding: clamp(14px, 2vw, 24px) 0;
+  padding: clamp(14px, 2vw, 24px) clamp(16px, 4vw, 56px);
   background: #000;
 }
 
-.viewport {
-  overflow: hidden;
-  width: 100%;
-}
-
-.track {
-  display: flex;
-  width: max-content;
-  --visible-logos: 6;
-  animation: logo-marquee 24s linear infinite;
-}
-
-.viewport:hover .track,
-.viewport:focus-within .track {
-  animation-play-state: paused;
-}
-
-.group {
-  display: flex;
-  flex: 0 0 max-content;
-  width: max-content;
+.logos {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
   align-items: center;
-  margin: 0;
+  gap: clamp(12px, 2vw, 24px);
+  max-width: 1440px;
+  margin: 0 auto;
   padding: 0;
   list-style: none;
 }
 
 .logo {
   display: grid;
-  flex: 0 0 calc(100vw / var(--visible-logos));
-  height: clamp(56px, 5.5vw, 72px);
+  min-width: 0;
+  min-height: 76px;
   place-items: center;
+  padding: 8px;
 }
 
 .logo img {
-  width: min(82%, 220px);
-  height: clamp(38px, 3.8vw, 52px);
+  display: block;
+  width: 100%;
+  max-width: 200px;
+  height: clamp(42px, 5vw, 64px);
   object-fit: contain;
 }
 
-@keyframes logo-marquee {
-  to {
-    transform: translateX(-50%);
+@media (max-width: 800px) {
+  .logos {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .track {
-    width: 100%;
-    animation: none;
+@media (max-width: 520px) {
+  .section {
+    padding-right: 8px;
+    padding-left: 8px;
   }
 
-  .group {
-    flex: 1 1 100%;
-    width: 100%;
-    flex-wrap: wrap;
-  }
-
-  .group[aria-hidden="true"] {
-    display: none;
+  .logos {
+    display: flex;
+    grid-template-columns: unset;
+    justify-content: space-between;
+    gap: clamp(2px, 0.6vw, 4px);
   }
 
   .logo {
-    flex-basis: calc(100% / var(--visible-logos));
+    flex: 0 1 auto;
+    min-height: 56px;
+    padding: 2px;
   }
-}
 
-@media (max-width: 1100px) {
-  .track {
-    --visible-logos: 4;
-  }
-}
-
-@media (max-width: 743px) {
-  .track {
-    --visible-logos: 3;
+  .logo img {
+    width: auto;
+    max-width: 100%;
+    height: clamp(16px, 4vw, 24px);
   }
 }

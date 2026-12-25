@@ -19,29 +19,19 @@ const brands = [
 export default function BrandLogoSlider() {
   return (
     <section className={styles.section} aria-label="Studio and organization logos">
-      <div className={styles.viewport}>
-        <div className={styles.track}>
-          {[0, 1].map((copy) => (
-            <ul
-              className={styles.group}
-              key={copy}
-              aria-hidden={copy === 1 ? true : undefined}
-            >
-              {brands.map((brand) => (
-                <li className={styles.logo} key={brand.name}>
-                  <Image
-                    src={brand.src}
-                    alt={copy === 0 ? brand.name : ""}
-                    width={brand.width}
-                    height={brand.height}
-                    sizes="(max-width: 600px) 140px, 190px"
-                  />
-                </li>
-              ))}
-            </ul>
-          ))}
-        </div>
-      </div>
+      <ul className={styles.logos}>
+        {brands.map((brand) => (
+          <li className={styles.logo} key={brand.name}>
+            <Image
+              src={brand.src}
+              alt={brand.name}
+              width={brand.width}
+              height={brand.height}
+              sizes="(max-width: 520px) 42vw, (max-width: 800px) 22vw, 14vw"
+            />
+          </li>
+        ))}
+      </ul>
     </section>
   );
 }
